@@ -1,0 +1,21 @@
+Municipal Finance Dashboard
+
+This project presents an end-to-end analytics solution developed using Power BI.
+
+Data was ingested, cleaned, and transformed using Power Query. A star schema model was implemented with the central fact table (factMunicipalFinance) and dimension tables (dimMunicipality, dimYear, dimItem).
+
+Incremental refresh was configured using RangeStart and RangeEnd parameters to improve performance and support scalable data ingestion.
+
+Key measures include:
+- Total Amount
+- Total Income
+- Total Expenditure
+- Surplus / Deficit
+
+The report provides an executive summary of financial performance, including comparisons across municipalities and analysis of income versus expenditure.
+
+Findings:
+- Total expenditure exceeds total income, indicating a deficit.
+- Some municipalities show significantly larger deficits than others.
+
+This solution demonstrates data modelling, transformation, and reporting aligned with business intelligence practices.

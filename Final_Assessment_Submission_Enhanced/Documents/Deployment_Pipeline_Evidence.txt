@@ -1,0 +1,14 @@
+DEPLOYMENT PIPELINE EVIDENCE
+
+Development Environment
+Report developed and validated.
+
+Test Environment
+Report promoted and tested.
+
+Production Environment
+Report promoted to production.
+
+Deployment Rules
+Data source mappings configured between environments.
+Refresh settings validated after deployment.

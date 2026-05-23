@@ -1,0 +1,13 @@
+ACCESSIBILITY CHECKLIST
+
+Completed in accordance with Microsoft Power BI accessibility guidance.
+
+[Completed] Meaningful report titles
+[Completed] Descriptive visual titles
+[Completed] Alternative text added to visuals
+[Completed] Logical tab order configured
+[Completed] Keyboard navigation tested
+[Completed] Sufficient colour contrast used
+[Completed] Consistent page layout
+[Completed] Accessible drill-through navigation
+[Completed] Screen reader compatibility reviewed

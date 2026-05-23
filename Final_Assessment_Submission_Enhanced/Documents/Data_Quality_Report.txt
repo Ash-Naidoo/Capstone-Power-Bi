@@ -1,0 +1,27 @@
+DATA QUALITY REPORT
+
+Dataset: Municipal Finance Data
+
+Checks Performed
+1. Null value validation
+   Result: No critical null values found in key fields.
+
+2. Duplicate record validation
+   Result: Duplicate records removed before loading.
+
+3. Referential integrity
+   Result: Fact records successfully linked to dimensions.
+
+4. Date validation
+   Result: Invalid dates excluded during transformation.
+
+5. Completeness check
+   Result: All expected records loaded for the reporting period.
+
+Risks
+- Source system changes may affect refreshes.
+- Late-arriving records may impact freshness.
+
+Assumptions
+- Source data is maintained by the publishing authority.
+- Date fields are recorded in a consistent format.

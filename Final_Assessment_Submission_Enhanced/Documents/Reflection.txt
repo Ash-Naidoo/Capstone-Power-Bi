@@ -1,0 +1,10 @@
+Reflection Log:
+
+This project provided practical experience in building a Power BI solution from data ingestion to reporting.
+
+Key learning areas included:
+- Data modelling using a star schema
+- Creating measures using DAX
+- Implementing incremental refresh
+
+The exercise highlighted the importance of structured data design and clear reporting.

@@ -1,0 +1,11 @@
+RISKS AND ASSUMPTIONS
+
+Risks
+- Data source availability may affect refresh schedules.
+- Schema changes could interrupt incremental loading.
+- Network outages may delay refresh completion.
+
+Assumptions
+- Source data remains publicly available.
+- Incremental refresh watermark field remains unchanged.
+- Historical data remains stable after publication.

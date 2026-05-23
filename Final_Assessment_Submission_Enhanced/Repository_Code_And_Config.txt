@@ -1,0 +1,19 @@
+REPOSITORY CONTENTS
+
+SQL Scripts
+- Incremental_Load.sql
+- Star_Schema.sql
+
+Configuration
+- Development Environment
+- Test Environment
+- Production Environment
+
+Incremental Strategy
+Only records newer than the last successful load are processed.
+
+Star Schema
+FactFinance
+DimDate
+DimMunicipality
+DimCategory

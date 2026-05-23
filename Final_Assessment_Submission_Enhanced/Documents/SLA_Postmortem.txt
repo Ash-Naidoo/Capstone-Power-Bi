@@ -1,0 +1,9 @@
+Service Levels:
+- Data is refreshed daily
+- Data completeness is validated across municipalities
+- Data accuracy is maintained through measure validation
+
+Postmortem:
+A refresh issue was simulated to demonstrate operational capability.
+The issue was traced to parameter configuration and resolved by correcting the date filters.
+Preventative steps include validating parameters prior to deployment.
